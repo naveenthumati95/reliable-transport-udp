@@ -134,12 +134,15 @@ docs/DESIGN.md         design notes
 Built as a team project by Group 26 for CS3104L (Networks Lab) at IIT Guwahati,
 July–November 2026.
 
-The protocol and tests were written in October 2026 in the team's private
-repository. This is a cleaned-up copy, so its commit history starts later.
+We developed the protocol and tests locally in October 2026 and published them
+here afterwards.
 
-<!-- TODO: add the remaining group members, and who did what. -->
-- Rahul Sannapureddy ([@RahulSannapureddy](https://github.com/RahulSannapureddy))
-- Naveen Thumati
+Team members:
+
+- Naveen
+- Rahul
+- Aryan
+- Akash
 
 The assignment is adapted from a Stanford CS 144 lab. `lib/rlib.c` and
 `lib/rlib.h` were provided with it and are not our work; everything the team
