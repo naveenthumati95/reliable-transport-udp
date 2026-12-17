@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: make
+      - name: End-to-end tests
+        run: make test
+      - name: Lossy tests under ASan/UBSan
+        run: |
+          make asan
+          ONLY='bidir|everything-w1$|heavy' tests/run.sh build/reliable-asan

@@ -1,0 +1,12 @@
+# Build output
+build/
+*.o
+
+# Runtime / test logs (the -l flag writes <pid>.in.log and <pid>.out.log)
+*.log
+__pycache__/
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
